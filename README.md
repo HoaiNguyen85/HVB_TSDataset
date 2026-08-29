@@ -61,7 +61,7 @@ The large processed dataset file should be made available through an external ar
 Please replace the placeholder below with the final archival link:
 
 ```text
-Full processed dataset: [TO BE ADDED: external download link]
+Full processed dataset: https://l1nk.dev/x16tgnu
 ```
 
 This GitHub repository provides the README, source code, scripts, smaller processed artifacts, experimental outputs, and instructions required to reproduce the study. The full dataset file can be downloaded separately from the external link once available.
